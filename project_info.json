@@ -1,0 +1,18 @@
+{
+"project_name": "AI Placement Preparation Assistant",
+"task_id": "AI-SS-012",
+"organization": "Data Alcott Systems",
+"student_code": "DAS018056",
+"college": "SRM TRP Engineering College",
+"domain": "Student Support and Internship Management",
+"programming_language": "Python",
+"libraries": [
+"Pandas",
+"NumPy",
+"Scikit-learn",
+"Matplotlib",
+"Seaborn"
+],
+"dataset_type": "Synthetic demonstration data",
+"project_status": "Development completed; repository setup in progress"
+}
